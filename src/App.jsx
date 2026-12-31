@@ -280,7 +280,7 @@ export default function App() {
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.9, delay: 0.65 }}
               >
-                Scroll slowly — every chapter was kept for you.
+                I love youuuuuuu, meri puchuuu — scroll slowly. ❤️
               </motion.p>
               <motion.p
                 className="hero-welcome-copy"
@@ -288,8 +288,8 @@ export default function App() {
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.9, delay: 0.8 }}
               >
-                A digital scrapbook of memories, quiet blooms, movie frames, diary notes, and one
-                letter before the clock turns to 2027.
+                Har ek chapter, har ek photo, aur dher sara pyaar sirf tumhare liye — meri
+                chuklupukluuu, tamuuuuu, aur cutuuuuuuu.
               </motion.p>
 
               <button

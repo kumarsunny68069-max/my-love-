@@ -60,7 +60,7 @@ export default function Intro({ onOpen }) {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.95, delay: 0.52, ease: [0.22, 1, 0.36, 1] }}
         >
-          Hey, my favourite person...
+          Hey, meri puchuuu...
         </motion.h1>
 
         <motion.p
@@ -69,7 +69,7 @@ export default function Intro({ onOpen }) {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.95, delay: 0.78, ease: [0.22, 1, 0.36, 1] }}
         >
-          I made a little something for you.
+          I love youuuuuuu, my cutuuuuuuu. ❤️
         </motion.p>
 
         <motion.p
@@ -78,7 +78,8 @@ export default function Intro({ onOpen }) {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.95, delay: 1.0, ease: [0.22, 1, 0.36, 1] }}
         >
-          It&apos;s a little world filled with our memories, feelings and moments.
+          Meri chuklupukluuu, meri tamuuuuu — I made this whole little world filled with our
+          memories, feelings and moments just for you.
         </motion.p>
 
         <motion.div

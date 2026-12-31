@@ -402,11 +402,12 @@ export default function GardenWalk({ onClose }) {
             >
               <span className="gwalk-stage-eyebrow">Secret Gazebo · Arrived</span>
               <h2 className="gwalk-finale-title">
-                You reached the heart of our garden ❤️
+                I love youuuuuuu, meri puchuuu ❤️
               </h2>
               <p className="gwalk-finale-sub">
-                If I could give you a real garden filled with every rose in the world, I still
-                don&apos;t think it would match how special you are to me.
+                Meri chuklupukluuu, meri tamuuuuu, meri cutuuuuuuu — agar main tumhare liye duniya
+                ka sabse khoobsurat rose garden bhi bana doon, woh phir bhi tumse zyada special nahi
+                ho sakta. 🥹🫶🏻
               </p>
               <div className="gwalk-finale-actions">
                 <button

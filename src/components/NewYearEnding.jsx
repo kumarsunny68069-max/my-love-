@@ -1,8 +1,16 @@
-import React, { useEffect, useRef } from 'react';
-import { motion } from 'framer-motion';
-import { ArrowUp, Sparkles } from 'lucide-react';
+import React, { useEffect, useRef, useState } from 'react';
+import { AnimatePresence, motion } from 'framer-motion';
+import { ArrowUp, Heart, Sparkles } from 'lucide-react';
 import { FINALE_PHOTOS } from '../data/memories';
 import MediaSlot from './MediaSlot';
+
+const LOVE_WHISPERS = [
+  'I love youuuuuuu, meri puchuuu! ❤️',
+  'Meri chuklupukluuu, hamesha khush rehna! 🥹',
+  'Dher sara pyaar, oye tamuuuuu! 🫶🏻',
+  'Sabse pyaari meri cutuuuuuuu! ❤️✨',
+  'I love youuuuuuu forever & always! ❤️',
+];
 
 const POLAROID_POSITIONS = [
   { top: '12%', left: '4%', rotate: -11, floatY: -10 },
@@ -19,6 +27,20 @@ const POLAROID_POSITIONS = [
 export default function NewYearEnding() {
   const canvasRef = useRef(null);
   const burstRef = useRef(null);
+  const [loveClicks, setLoveClicks] = useState(0);
+  const [floatingNotes, setFloatingNotes] = useState([]);
+
+  const handleSendLove = () => {
+    burstRef.current?.();
+    const id = Date.now() + Math.random();
+    const text = LOVE_WHISPERS[loveClicks % LOVE_WHISPERS.length];
+    const xPct = 20 + Math.random() * 60;
+    setLoveClicks((c) => c + 1);
+    setFloatingNotes((prev) => [...prev.slice(-4), { id, text, xPct }]);
+    window.setTimeout(() => {
+      setFloatingNotes((prev) => prev.filter((item) => item.id !== id));
+    }, 3000);
+  };
 
   useEffect(() => {
     const canvas = canvasRef.current;
@@ -206,14 +228,34 @@ export default function NewYearEnding() {
 
         <p className="ending-signoff">With love, always. ❤️</p>
 
+        <p
+          style={{
+            margin: '0.85rem auto 0',
+            fontFamily: 'var(--font-script)',
+            fontSize: 'clamp(1.25rem, 3vw, 1.6rem)',
+            color: '#E8B8C9',
+            textShadow: '0 0 18px rgba(232,184,201,0.32)',
+          }}
+        >
+          Dher sara I love youuuuuuu — puchuuu, chuklupukluuu, tamuuuuu, cutuuuuuuu 🥹🫶🏻
+        </p>
+
         <div className="ending-actions">
           <button
             type="button"
             className="btn-luxe"
+            onClick={handleSendLove}
+          >
+            <Heart size={16} fill="currentColor" />
+            {loveClicks > 0 ? `Love youuuuuuu × ${loveClicks} ❤️` : 'Send Love Youuuuuuu ❤️'}
+          </button>
+          <button
+            type="button"
+            className="btn-ghost"
             onClick={() => burstRef.current?.()}
           >
-            <Sparkles size={16} />
-            Make a Wish · Fireworks
+            <Sparkles size={14} />
+            Fireworks
           </button>
           <button
             type="button"
@@ -223,6 +265,47 @@ export default function NewYearEnding() {
             <ArrowUp size={14} />
             Back to top
           </button>
+        </div>
+
+        {/* Floating love whisper popups */}
+        <div
+          aria-live="polite"
+          style={{
+            position: 'fixed',
+            inset: 0,
+            pointerEvents: 'none',
+            zIndex: 55,
+            overflow: 'hidden',
+          }}
+        >
+          <AnimatePresence>
+            {floatingNotes.map((note) => (
+              <motion.span
+                key={note.id}
+                initial={{ opacity: 0, y: 18, scale: 0.85 }}
+                animate={{ opacity: 1, y: -120, scale: 1.04 }}
+                exit={{ opacity: 0, y: -190, scale: 0.96 }}
+                transition={{ duration: 2.6, ease: [0.22, 1, 0.36, 1] }}
+                style={{
+                  position: 'absolute',
+                  left: `${note.xPct}%`,
+                  bottom: '22%',
+                  transform: 'translateX(-50%)',
+                  padding: '0.52rem 1.05rem',
+                  borderRadius: 999,
+                  background: 'rgba(37, 11, 24, 0.88)',
+                  border: '1px solid rgba(232, 184, 201, 0.55)',
+                  boxShadow: '0 10px 30px rgba(0,0,0,0.45)',
+                  color: '#F7EBDD',
+                  fontFamily: 'var(--font-script)',
+                  fontSize: 'clamp(1.1rem, 3vw, 1.4rem)',
+                  whiteSpace: 'nowrap',
+                }}
+              >
+                {note.text}
+              </motion.span>
+            ))}
+          </AnimatePresence>
         </div>
       </motion.div>
     </section>
