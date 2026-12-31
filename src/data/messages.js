@@ -42,7 +42,7 @@ export const FLOWERS = [
     kind: 'rose',
     palette: { main: '#C98A7A', highlight: '#F3D6C6', deep: '#7A3D3E', stem: '#4C5D4B' },
     title: 'Forever feeling',
-    message: 'Dher sara love youuuuuuu, meri tamuuuuu. ❤️',
+    message: 'Dher sara love youuuuuuu, meri jaan. ❤️',
     subnote: 'I hope we keep making countless memories and laughing at the silliest things.',
     swayDur: '5.9s',
     swayDelay: '-2.1s',
@@ -86,7 +86,7 @@ export const FLOWERS = [
     kind: 'peony',
     palette: { main: '#B75574', highlight: '#F1C7D4', deep: '#641F38', stem: '#4C5C4B' },
     title: 'One more time',
-    message: 'Love youuuuuuu, love youuuuuuu, love youuuuuuu, tamuuuuu! ❤️🥹',
+    message: 'Love youuuuuuu, love youuuuuuu, love youuuuuuu, puchuuu! ❤️🥹',
     subnote: 'Always cheering the loudest for you and every dream you carry.',
     swayDur: '7.1s',
     swayDelay: '-1.4s',
@@ -118,11 +118,11 @@ export const DIARY_ENTRIES = [
     id: 'diary-03',
     category: 'Always Remember',
     dateLabel: 'Diary Note 03',
-    title: 'Oye tamuuuuu, suno',
+    title: 'Oye puchuuu, suno',
     preview: 'Kabhi bhi low feel ho toh bas ye card dobara khol lena.',
     fullMessage:
-      'Jab bhi duniya heavy lage ya dimaag overthink kare, yaad rakhna tum akeli nahi ho. Main hamesha tumhari team mein hoon — no matter what. I love youuuuuuu, tamuuuuu. 🫶🏻',
-    footerTag: 'Tamuuuuu',
+      'Jab bhi duniya heavy lage ya dimaag overthink kare, yaad rakhna tum akeli nahi ho. Main hamesha tumhari team mein hoon — no matter what. I love youuuuuuu, meri jaan. 🫶🏻',
+    footerTag: 'Always Here',
   },
   {
     id: 'diary-04',
@@ -151,7 +151,7 @@ export const DIARY_ENTRIES = [
     title: 'Agla saal, humara saal',
     preview: 'Aur kareeb, aur hansi, aur hazaar khoobsurat yaadein.',
     fullMessage:
-      'Iss 2027 mein bas itni dua hai ki hum dono khush rahein, saath grow karein, aur har ek naya chapter haath pakad ke likhein — meri puchuuu, chuklupukluuu, tamuuuuu, cutuuuuuuu. ❤️',
+      'Iss 2027 mein bas itni dua hai ki hum dono khush rahein, saath grow karein, aur har ek naya chapter haath pakad ke likhein — meri puchuuu, chuklupukluuu, cutuuuuuuu. ❤️',
     footerTag: '2027',
   },
 ];

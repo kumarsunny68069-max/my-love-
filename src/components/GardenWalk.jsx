@@ -405,7 +405,7 @@ export default function GardenWalk({ onClose }) {
                 I love youuuuuuu, meri puchuuu ❤️
               </h2>
               <p className="gwalk-finale-sub">
-                Meri chuklupukluuu, meri tamuuuuu, meri cutuuuuuuu — agar main tumhare liye duniya
+                Meri chuklupukluuu, meri cutuuuuuuu — agar main tumhare liye duniya
                 ka sabse khoobsurat rose garden bhi bana doon, woh phir bhi tumse zyada special nahi
                 ho sakta. 🥹🫶🏻
               </p>

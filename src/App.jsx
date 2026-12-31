@@ -290,7 +290,7 @@ export default function App() {
                 transition={{ duration: 0.9, delay: 0.8 }}
               >
                 Har ek chapter, har ek photo, aur dher sara pyaar sirf tumhare liye — meri
-                chuklupukluuu, tamuuuuu, aur cutuuuuuuu.
+                chuklupukluuu aur cutuuuuuuu.
               </motion.p>
 
               <button

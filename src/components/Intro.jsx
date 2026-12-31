@@ -78,7 +78,7 @@ export default function Intro({ onOpen }) {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.95, delay: 1.0, ease: [0.22, 1, 0.36, 1] }}
         >
-          Meri chuklupukluuu, meri tamuuuuu — I made this whole little world filled with our
+          Meri chuklupukluuu — I made this whole little world filled with our
           memories, feelings and moments just for you.
         </motion.p>
 

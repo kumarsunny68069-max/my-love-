@@ -7,7 +7,7 @@ import MediaSlot from './MediaSlot';
 const LOVE_WHISPERS = [
   'I love youuuuuuu, meri puchuuu! ❤️',
   'Meri chuklupukluuu, hamesha khush rehna! 🥹',
-  'Dher sara pyaar, oye tamuuuuu! 🫶🏻',
+  'Dher sara pyaar, meri cutuuuuuuu! 🫶🏻',
   'Sabse pyaari meri cutuuuuuuu! ❤️✨',
   'I love youuuuuuu forever & always! ❤️',
 ];
@@ -237,7 +237,7 @@ export default function NewYearEnding() {
             textShadow: '0 0 18px rgba(232,184,201,0.32)',
           }}
         >
-          Dher sara I love youuuuuuu — puchuuu, chuklupukluuu, tamuuuuu, cutuuuuuuu 🥹🫶🏻
+          Dher sara I love youuuuuuu — puchuuu, chuklupukluuu, cutuuuuuuu 🥹🫶🏻
         </p>
 
         <div className="ending-actions">

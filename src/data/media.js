@@ -74,7 +74,7 @@ export const HER_PHOTOS = [
   { id: 'her-04', photo: '/her-things/her-04.jpg', label: '04', note: 'Little keepsake 04' },
   { id: 'her-05', photo: '/her-things/her-05.jpg', label: '05', note: 'Soft moments ✨' },
   { id: 'her-06', photo: '/her-things/her-06.jpg', label: '06', note: 'Cute little details 🫶🏻' },
-  { id: 'her-07', photo: '/her-things/her-07.jpg', label: '07', note: 'Oye tamuuuuu ❤️' },
+  { id: 'her-07', photo: '/her-things/her-07.jpg', label: '07', note: 'Meri jaan ❤️' },
   { id: 'her-08', photo: '/her-things/her-08.jpg', label: '08', note: 'Little keepsake 08' },
   { id: 'her-09', photo: '/her-things/her-09.jpg', label: '09', note: 'Meri cutuuuuuuu 🥹' },
   { id: 'her-10', photo: '/her-things/her-10.jpg', label: '10', note: 'I love youuuuuuu ❤️' },
