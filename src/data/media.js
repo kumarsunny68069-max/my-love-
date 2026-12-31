@@ -24,7 +24,7 @@ export const VIDEO_REELS = [
   { id: 'reel-09', number: '09', title: 'Memory Reel 09', subtitle: 'Tap play to watch', videoSrc: '/memories/videos/reel-09.mp4' },
   { id: 'reel-10', number: '10', title: 'Memory Reel 10', subtitle: 'Tap play to watch', videoSrc: '/memories/videos/reel-10.mp4' },
   { id: 'reel-11', number: '11', title: 'Memory Reel 11', subtitle: 'Tap play to watch', videoSrc: '/memories/videos/reel-11.mp4' },
-  { id: 'reel-12', number: '12', title: 'Memory Reel 12', subtitle: 'Tap play to watch', videoSrc: '/memories/videos/reel-12.mp4' },
+  { id: 'reel-12', number: '12', title: 'Memory Reel 12', subtitle: 'Tap play to watch', videoSrc: '/memories/videos/reel-12.mp4?v=2' },
   { id: 'reel-13', number: '13', title: 'Memory Reel 13', subtitle: 'Tap play to watch', videoSrc: '/memories/videos/reel-13.mp4' },
   { id: 'reel-14', number: '14', title: 'Memory Reel 14', subtitle: 'Tap play to watch', videoSrc: '/memories/videos/reel-14.mp4' },
   { id: 'reel-15', number: '15', title: 'Memory Reel 15', subtitle: 'Tap play to watch', videoSrc: '/memories/videos/reel-15.mp4' },
