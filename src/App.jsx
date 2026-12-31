@@ -7,6 +7,7 @@ import FloatingAtmosphere from './components/FloatingAtmosphere';
 import MemoryTimeline from './components/MemoryTimeline';
 import FlowerGarden from './components/FlowerGarden';
 import Cinema from './components/Cinema';
+import HerThings from './components/HerThings';
 import MemoryDiary from './components/MemoryDiary';
 import LoveLetter from './components/LoveLetter';
 import NewYearEnding from './components/NewYearEnding';
@@ -313,6 +314,9 @@ export default function App() {
 
             <div className="chapter-divider" aria-hidden="true" />
             <Cinema onDuckMusic={handleDuckMusic} />
+
+            <div className="chapter-divider" aria-hidden="true" />
+            <HerThings onDuckMusic={handleDuckMusic} />
 
             <div className="chapter-divider" aria-hidden="true" />
             <MemoryDiary />

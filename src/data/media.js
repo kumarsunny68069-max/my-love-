@@ -65,3 +65,28 @@ export const VOICE_NOTES = [
     slotLabel: 'note-02.mp3',
   },
 ];
+
+// ── Special Chapter: Her Little Things (13 photos + 5 clips) ─────────────────
+export const HER_PHOTOS = [
+  { id: 'her-01', photo: '/her-things/her-01.jpg', label: '01', note: 'For my puchuuu ❤️' },
+  { id: 'her-02', photo: '/her-things/her-02.jpg', label: '02', note: 'Little keepsake 02' },
+  { id: 'her-03', photo: '/her-things/her-03.jpg', label: '03', note: 'Meri chuklupukluuu 🥹' },
+  { id: 'her-04', photo: '/her-things/her-04.jpg', label: '04', note: 'Little keepsake 04' },
+  { id: 'her-05', photo: '/her-things/her-05.jpg', label: '05', note: 'Soft moments ✨' },
+  { id: 'her-06', photo: '/her-things/her-06.jpg', label: '06', note: 'Cute little details 🫶🏻' },
+  { id: 'her-07', photo: '/her-things/her-07.jpg', label: '07', note: 'Oye tamuuuuu ❤️' },
+  { id: 'her-08', photo: '/her-things/her-08.jpg', label: '08', note: 'Little keepsake 08' },
+  { id: 'her-09', photo: '/her-things/her-09.jpg', label: '09', note: 'Meri cutuuuuuuu 🥹' },
+  { id: 'her-10', photo: '/her-things/her-10.jpg', label: '10', note: 'I love youuuuuuu ❤️' },
+  { id: 'her-11', photo: '/her-things/her-11.jpg', label: '11', note: 'Little keepsake 11' },
+  { id: 'her-12', photo: '/her-things/her-12.jpg', label: '12', note: 'Always kept close ✨' },
+  { id: 'her-13', photo: '/her-things/her-13.jpg', label: '13', note: 'Flowers & tiny hands 🫶🏻' },
+];
+
+export const HER_VIDEOS = [
+  { id: 'hv-01', title: 'Clip 01', sub: 'Her Little World', videoSrc: '/her-things/her-clip-01.mp4' },
+  { id: 'hv-02', title: 'Clip 02', sub: 'Her Little World', videoSrc: '/her-things/her-clip-02.mp4' },
+  { id: 'hv-03', title: 'Clip 03', sub: 'Her Little World', videoSrc: '/her-things/her-clip-03.mp4' },
+  { id: 'hv-04', title: 'Clip 04', sub: 'Her Little World', videoSrc: '/her-things/her-clip-04.mp4' },
+  { id: 'hv-05', title: 'Clip 05', sub: 'Her Little World', videoSrc: '/her-things/her-clip-05.mp4' },
+];

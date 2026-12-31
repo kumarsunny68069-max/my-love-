@@ -7,6 +7,7 @@ export const CHAPTERS = [
   { id: 'story', num: '02', label: 'Our Story' },
   { id: 'flowers', num: '03', label: 'Flowers' },
   { id: 'cinema', num: '04', label: 'Cinema' },
+  { id: 'her-things', num: '♥', label: 'Her Things' },
   { id: 'diary', num: '05', label: 'Diary' },
   { id: 'letter', num: '06', label: 'Letter' },
   { id: 'newyear', num: '07', label: '2027' },

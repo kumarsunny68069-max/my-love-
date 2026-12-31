@@ -2061,6 +2061,187 @@ a {
 }
 
 /* ==========================================================================
+   Special Chapter — Her Little Things (Editorial Masonry + Clips)
+   ========================================================================== */
+.her-section {
+  background:
+    radial-gradient(circle at 82% 18%, rgba(232, 184, 201, 0.12), transparent 46%),
+    radial-gradient(circle at 16% 74%, rgba(116, 31, 60, 0.28), transparent 52%),
+    linear-gradient(180deg, #1c0712 0%, #240917 50%, #1c0712 100%);
+}
+
+.her-masonry {
+  column-count: 2;
+  column-gap: 0.9rem;
+  margin-bottom: 3rem;
+}
+
+@media (min-width: 720px) {
+  .her-masonry {
+    column-count: 3;
+    column-gap: 1.25rem;
+  }
+}
+
+@media (min-width: 1060px) {
+  .her-masonry {
+    column-count: 4;
+    column-gap: 1.4rem;
+  }
+}
+
+.her-photo-card {
+  position: relative;
+  display: block;
+  width: 100%;
+  break-inside: avoid;
+  margin-bottom: 0.9rem;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid rgba(214, 164, 142, 0.24);
+  background: #17050e;
+  box-shadow: 0 18px 40px rgba(8, 2, 6, 0.45);
+  transition: transform 0.4s var(--ease-cinema), border-color 0.35s ease, box-shadow 0.35s ease;
+  text-align: left;
+  padding: 0;
+}
+
+@media (min-width: 720px) {
+  .her-photo-card {
+    margin-bottom: 1.25rem;
+  }
+}
+
+.her-photo-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--rose-gold-bright);
+  box-shadow: 0 24px 56px rgba(6, 1, 5, 0.62);
+}
+
+.her-photo-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  transition: transform 0.65s var(--ease-cinema);
+}
+
+.her-photo-card:hover img {
+  transform: scale(1.03);
+}
+
+.her-photo-overlay {
+  position: absolute;
+  inset: auto 0 0 0;
+  padding: 1.4rem 0.75rem 0.65rem;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.4rem;
+  background: linear-gradient(180deg, transparent 0%, rgba(16, 4, 10, 0.86) 100%);
+}
+
+.her-photo-num {
+  font-size: 0.6rem;
+  letter-spacing: 0.18em;
+  color: var(--rose-gold-bright);
+}
+
+.her-photo-note {
+  font-family: var(--font-script);
+  font-size: clamp(0.92rem, 2.2vw, 1.08rem);
+  color: var(--ivory);
+  text-align: right;
+  line-height: 1.15;
+}
+
+.her-videos-block {
+  margin-top: 1rem;
+}
+
+.her-video-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.85rem;
+}
+
+@media (min-width: 680px) {
+  .her-video-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.1rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .her-video-grid {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 1.15rem;
+  }
+}
+
+.her-video-card {
+  position: relative;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid rgba(214, 164, 142, 0.22);
+  background: #14040c;
+  padding: 0;
+  text-align: center;
+  transition: transform 0.35s var(--ease-cinema), border-color 0.3s ease;
+}
+
+.her-video-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--rose-gold-bright);
+}
+
+.her-video-preview {
+  position: relative;
+  aspect-ratio: 9 / 14;
+  background: #0a0206;
+  overflow: hidden;
+}
+
+.her-video-preview video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 22%;
+  pointer-events: none;
+}
+
+.her-video-scrim {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(16, 4, 10, 0.32);
+}
+
+.her-video-play {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(37, 11, 24, 0.84);
+  border: 1px solid rgba(247, 235, 221, 0.56);
+  color: var(--ivory);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.45);
+}
+
+.her-video-meta {
+  padding: 0.6rem 0.5rem;
+}
+
+.her-video-title {
+  font-family: var(--font-display);
+  font-size: 0.88rem;
+  color: var(--ivory);
+}
+
+/* ==========================================================================
    Chapter 05 — Things I Never Want To Forget (Memory Diary)
    ========================================================================== */
 .diary-section {
